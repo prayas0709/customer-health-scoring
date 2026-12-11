@@ -1,14 +1,14 @@
 {
  "summary": {
   "accounts": 240,
-  "churned": 53,
-  "churn_rate": 22.1,
-  "auc": 0.739,
-  "precision_at_20": 55.0,
-  "lift_at_20": 2.49,
+  "churned": 61,
+  "churn_rate": 25.4,
+  "auc": 0.809,
+  "precision_at_20": 75.0,
+  "lift_at_20": 2.95,
   "high_band": 24,
-  "watch_band": 60,
-  "arr_at_risk": 9445864,
+  "watch_band": 61,
+  "arr_at_risk": 11722692,
   "weights": {
    "usage_trend": 0.32,
    "seat_utilisation": 0.22,
@@ -16,44 +16,44 @@
    "billing": 0.16,
    "exec_engagement": 0.12
   },
-  "high_cut": 50.3,
-  "watch_cut": 41.0
+  "high_cut": 45.7,
+  "watch_cut": 36.2
  },
  "calibration": [
   {
    "band": "1-48",
-   "score_range": "46-62",
+   "score_range": "41-76",
    "accounts": 48,
-   "churned": 24,
-   "rate": 50.0
+   "churned": 29,
+   "rate": 60.4
   },
   {
    "band": "49-96",
-   "score_range": "38-46",
+   "score_range": "35-41",
+   "accounts": 48,
+   "churned": 15,
+   "rate": 31.2
+  },
+  {
+   "band": "97-144",
+   "score_range": "29-35",
    "accounts": 48,
    "churned": 12,
    "rate": 25.0
   },
   {
-   "band": "97-144",
-   "score_range": "31-38",
-   "accounts": 48,
-   "churned": 7,
-   "rate": 14.6
-  },
-  {
    "band": "145-192",
-   "score_range": "23-31",
+   "score_range": "20-29",
    "accounts": 48,
-   "churned": 7,
-   "rate": 14.6
+   "churned": 5,
+   "rate": 10.4
   },
   {
    "band": "193-240",
-   "score_range": "9-23",
+   "score_range": "3-19",
    "accounts": 48,
-   "churned": 3,
-   "rate": 6.2
+   "churned": 0,
+   "rate": 0.0
   }
  ],
  "bands": [

@@ -18,6 +18,17 @@ NAMES = ["Helios Analytics", "Vantage Retail", "Kestrel Labs", "Meridian Foods",
          "Northwind Freight", "Lumen Fintech", "Sunrise Pharma", "Tessera Media", "Ironwood Logistics"]
 
 
+USED = {}
+SUFFIX = ["Analytics", "Retail", "Labs", "Foods", "Robotics", "Health", "Media", "Systems", "Partners", "Group"]
+
+
+def unique_name():
+    base = f"{random.choice(NAMES).split()[0]} {random.choice(SUFFIX)}"
+    used = USED.get(base, 0)
+    USED[base] = used + 1
+    return base if used == 0 else f"{base} {['II','III','IV','V','VI'][min(used-1, 4)]}"
+
+
 def gen_account(i):
     plan, base_arr, lo, hi = random.choice(PLANS)
     arr = int(base_arr * random.uniform(0.6, 1.8))
@@ -55,7 +66,7 @@ def gen_account(i):
 
     return {
         "id": f"ACC-{1000 + i}",
-        "name": f"{random.choice(NAMES).split()[0]} {random.choice(['Analytics','Retail','Labs','Foods','Robotics','Health','Media','Systems'])}",
+        "name": unique_name(),
         "plan": plan,
         "arr": arr,
         "seats": seats,

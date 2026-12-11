@@ -23,13 +23,13 @@ Every customer success team has a health score and nobody trusts it. The score i
 
 | | |
 | --- | --- |
-| Accounts | 240, of which 53 churned (22.1%) |
-| AUC | **0.74** |
-| Precision at the top 20 | **55%** (2.5× the 22% base rate) |
-| High-risk band | 24 accounts, ₹94.5L of ARR |
+| Accounts | 240, of which 61 churned (25.4%) |
+| AUC | **0.81** |
+| Precision at the top 20 | **75%** (3.0× the 25% base rate) |
+| High-risk band | 24 accounts, ₹117.2L of ARR |
 | Top slice churn rate | see the calibration table on the page |
 
-An AUC of 0.74 is a fair result for a five-factor additive model with fixed weights. A logistic regression on the same inputs would do better and would also be harder to explain in a renewal call; the README says which trade this makes rather than pretending the score is optimal.
+An AUC of 0.81 is a fair result for a five-factor additive model with fixed weights, on data where the label was drawn from those same factors. A logistic regression on the same inputs would do better and would also be harder to explain in a renewal call; the README says which trade this makes rather than pretending the score is optimal.
 
 ## Run it
 
